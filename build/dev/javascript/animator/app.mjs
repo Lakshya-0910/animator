@@ -99,7 +99,7 @@ export const Msg$ToggleCode$const = new ToggleCode();
 export const Msg$ToggleCode = () => Msg$ToggleCode$const;
 export const Msg$isToggleCode = (value) => value instanceof ToggleCode;
 
-const stroke_color = "#111827";
+const stroke_color = "#f9fafb";
 
 const new_drawing_template = "fn draw(shape_slider: Int) -> List(Path) {\n [Path(Line(Point(0, 0), Point(100, 100)), 0, 10, 2)]\n}\n";
 

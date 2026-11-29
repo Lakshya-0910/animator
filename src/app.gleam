@@ -33,7 +33,7 @@ pub const include_video_in_gallery = False
 
 //const default_code = "fn draw(shape_slider: Int) -> List(Path) {\n  [Path(Line(Point(0, 0), Point(100, 100)), 0, 10, 2)]\n}\n"
 const new_drawing_template = "fn draw(shape_slider: Int) -> List(Path) {\n [Path(Line(Point(0, 0), Point(100, 100)), 0, 10, 2)]\n}\n"
-const stroke_color = "#111827"
+const stroke_color = "#f9fafb"
 // ── Model ──────────────────────────────────────────────────────────────────────
 
 pub type Model {
