@@ -107,7 +107,7 @@ const new_drawing_template = "fn draw(shape_slider: Int) -> List(Path) {\n [Path
  * Your app's public address, once you've deployed it in Problem 13, such as
  * "https://your-username.github.io/animator/".
  */
-export const public_url = "https://github.com/Lakshya-0910/animator";
+export const public_url = "https://lakshya-0910.github.io/animator/";
 
 /**
  * Set to True if you would like your app's URL included in the course gallery.
