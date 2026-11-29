@@ -1,0 +1,9 @@
+For this extension, I expanded the Animator mini-language and rendering pipeline to support multi-color
+drawing, smooth curves, circles, and regular polygons without altering the existing Point, Line, or Path 
+definitions. Specifically, I introduced three new Shape variants-Circle(center, radius), Polygon(center, radius, sides), 
+and Curve(start, control, end)-along with a ColorShape(shape, color) wrapper that overrides the default dark stroke with 
+a named color palette (red, orange, yellow, green, blue, purple, pink, teal, black, and white). To support rich geometric 
+and trignometric designs cleanly in an integer-only language, I also added built-in functions for integer square roots, 
+scaled sine and cosine (scaled by 1000), and list generation via list.range. On the rendering side, circles and regular 
+polygons are tessellated into closed polylines, quadratic Bezier curves are sampled into smooth segments, and render_path 
+extracts per_path stroke colors so users can layer colorful, animated geometric artwork.
